@@ -1,0 +1,219 @@
+# Strategic Consequence Lab
+
+This project is not a generic business simulation.
+
+It is simultaneously:
+
+* A marketing strategy learning platform
+* A managerial decision-making laboratory
+* A pedagogical intervention experiment
+* A behavioral research platform
+
+The project has already undergone extensive architecture design, implementation, testing, migration, and validation work across Abacus AI and Replit.
+
+You are continuing development after Stage 5.6.
+
+Your first responsibility is preserving architecture integrity.
+
+Your second responsibility is improving realism and learning quality.
+
+Only after that should new stages be implemented.
+
+---
+
+## Project Purpose
+
+Strategic Consequence Lab is designed to teach:
+
+* strategic marketing
+* STP thinking
+* resource allocation under constraints
+* customer understanding
+* competitive strategy
+* managerial trade-offs
+* ethical decision making under uncertainty
+
+Participants should learn through consequences rather than instruction.
+
+The simulation should not reveal formulas.
+
+The simulation should reveal consequences.
+
+---
+
+## Research Purpose
+
+The platform is also a research instrument.
+
+We are studying:
+
+* decision making
+* strategic reasoning
+* transfer of learning
+* intervention effectiveness
+* confidence calibration
+* information search behavior
+* ethical judgment under uncertainty
+
+Many mechanics exist because of research requirements.
+
+Do not simplify them without understanding why they exist.
+
+---
+
+## Current Status
+
+Completed:
+
+* Stage 0
+* Stage 1
+* Stage 2
+* Stage 3
+* Stage 4
+* Stage 5
+* Stage 5.5
+* Stage 5.6
+
+The next major implementation stage is Stage 6.
+
+However, before Stage 6 begins, implement the following Stage 5.7 improvements identified through actual playtesting.
+
+---
+
+# Stage 5.7 — Usability and Realism Improvements
+
+## Priority 1 — UX Fixes
+
+### Resource Allocation Controls
+
+Replace allocation +/- controls with proper sliders.
+
+Provide immediate visual feedback.
+
+### Briefing Screens
+
+Remove forced waiting timers.
+
+Replace them with acknowledgement checkboxes.
+
+Continue logging dwell time and engagement metrics.
+
+### Pricing Scale
+
+Fix inconsistency between:
+
+* displayed scale (5–50)
+* actual slider scale (0–100)
+
+Ensure labels, values, and behavior match.
+
+### Positioning Workflow
+
+Current workflow is confusing because positioning changes consume resources after allocation decisions are already made.
+
+Redesign flow:
+
+1. Choose positioning
+2. Show repositioning cost
+3. Show remaining resource pool
+4. Allocate remaining resources
+
+### Final Results Screen
+
+Fix any positioning display issues.
+
+Positioning should never display as N/A.
+
+Add:
+
+* profitability
+* revenue
+* market share
+* awareness
+
+Review overall summary quality.
+
+---
+
+## Priority 2 — Research Marketplace Review
+
+Current rule:
+
+Maximum 2 reports.
+
+Evaluate whether this remains pedagogically justified.
+
+Compare:
+
+### Option A
+
+Maximum report count.
+
+### Option B
+
+Budget-constrained purchasing.
+
+Provide recommendation with rationale.
+
+Do not automatically remove the restriction.
+
+---
+
+## Priority 3 — Explanation Clarity
+
+Improve clarity around:
+
+* research budget multiplier
+* positioning cost
+* pricing scale
+
+Participants should understand the mechanics without being told how to optimize them.
+
+---
+
+# Stage 6 Readiness Review
+
+While implementing Stage 5.7, review the following issues discovered through playtesting.
+
+Do not necessarily implement them yet.
+
+Assess whether they belong in Stage 6.
+
+### Market Realism
+
+* Segment reports feel static.
+* Segments appear static across rounds.
+* Public sentiment feels generic rather than market-responsive.
+* Competitors do not appear sufficiently segment-aware.
+* Competitors rarely contest segment ownership.
+
+### Content Variety
+
+* Customer voices repeat too frequently.
+* Market briefing facts repeat too frequently.
+* Trending items repeat too frequently.
+* Coaching messages repeat too frequently.
+
+### Visualization
+
+Evaluate future feasibility of:
+
+* segment size changes on perceptual maps
+* competitor size changes on perceptual maps
+* visible segment evolution
+
+---
+
+# After Completion
+
+Provide a concise report covering:
+
+1. Files changed
+2. UX improvements completed
+3. Research marketplace recommendation
+4. Remaining realism issues
+5. Stage 6 readiness assessment
+6. Which Stage 6 capabilities already partially exist
+7. Which Stage 6 capabilities still need implementation
+
+Only after this assessment should Stage 6 implementation begin.

@@ -1,0 +1,376 @@
+# Stage 6 — Living Market Evolution
+
+The platform is now at Stage 5.7.
+
+Do not revisit migration work.
+
+Do not revisit authentication.
+
+Do not revisit database architecture.
+
+Do not revisit API architecture.
+
+Do not perform another audit.
+
+The objective of Stage 6 is simple:
+
+Make the market feel alive.
+
+The participant should increasingly feel:
+
+"The market exists independently of me."
+
+The participant should influence the market.
+
+The participant should not control the market.
+
+---
+
+# Design Philosophy
+
+Stage 6 is NOT about adding complexity.
+
+Stage 6 is about improving realism.
+
+The market should evolve even when the participant does nothing.
+
+Competitors should pursue opportunities.
+
+Segments should evolve.
+
+Public sentiment should evolve.
+
+Market narratives should evolve.
+
+The simulation should begin to feel like a living category rather than a sequence of rounds.
+
+---
+
+# Part 1 — Dynamic Segment Evolution
+
+Current state:
+
+Segments have fixed growth trajectories.
+
+Example:
+
+Health Seekers grow according to predefined arrays.
+
+This creates static behavior.
+
+Implement:
+
+Segment growth should become partially responsive.
+
+Inputs may include:
+
+* category momentum
+* competitor investments
+* participant investments
+* positioning trends
+* public sentiment
+
+Requirements:
+
+* deterministic
+* bounded
+* explainable
+* reproducible
+
+Do NOT create runaway growth.
+
+Segments should evolve gradually.
+
+Example:
+
+Health Seekers should grow faster if multiple brands invest in health.
+
+Budget Families should grow during value-oriented market periods.
+
+Young Professionals may respond to premiumization trends.
+
+The market should shape segments.
+
+Segments should not simply follow fixed scripts.
+
+---
+
+# Part 2 — Segment Ownership
+
+Create explicit segment ownership tracking.
+
+For every round calculate:
+
+* participant share within segment
+* competitor share within segment
+* ownership trend
+
+Examples:
+
+Health Seekers:
+Participant 31%
+ZapBites 28%
+NoodleKing 19%
+
+Rural Loyalists:
+DeshiMeal 45%
+Participant 12%
+
+This information does not need to be directly visible yet.
+
+It should exist in the engine.
+
+It will support:
+
+* competitor reactions
+* Stage 7
+* Stage 8
+* Stage 9
+* research analytics
+
+Store ownership history.
+
+---
+
+# Part 3 — Competitor Segment Intelligence
+
+Current competitors react mostly to:
+
+* market share
+* positioning movement
+* observable signals
+
+Extend this.
+
+Competitors should also observe:
+
+* segment ownership changes
+* segment momentum
+* emerging segment opportunities
+
+Examples:
+
+If participant dominates Health Seekers:
+
+ZapBites should become more interested.
+
+If participant dominates Rural Loyalists:
+
+DeshiMeal should become more interested.
+
+If a segment grows rapidly:
+
+all competitors may evaluate it.
+
+Competitors should still operate under bounded information.
+
+Do NOT allow competitors to observe hidden variables.
+
+Do NOT allow competitors to observe strategic intent.
+
+Do NOT allow competitors to observe allocation splits.
+
+---
+
+# Part 4 — Threshold-Based Competitive Responses
+
+Implement threshold-triggered responses.
+
+This is not fuzzy logic.
+
+This is not scripting.
+
+This is strategic attention.
+
+Example:
+
+IF
+
+participant owns >25% of Health Seekers
+
+AND
+
+ownership increased for 2 consecutive rounds
+
+THEN
+
+ZapBites may prioritize health-defense actions.
+
+Examples of responses:
+
+* health variant launch
+* premium repositioning
+* digital campaign
+* distribution expansion
+* segment defense
+
+Responses should emerge through existing competitor architecture.
+
+Do not hardcode single outcomes.
+
+Create a reusable threshold system.
+
+---
+
+# Part 5 — Public Sentiment Evolution
+
+Current sentiment feels too participant-centric.
+
+Public sentiment should become category-centric.
+
+Inputs may include:
+
+* participant actions
+* competitor actions
+* segment shifts
+* category events
+* positioning trends
+
+Examples:
+
+If multiple firms pursue health:
+
+Public sentiment may discuss ingredients.
+
+If price wars intensify:
+
+Public sentiment may discuss value.
+
+If premiumization increases:
+
+Public sentiment may discuss quality.
+
+Sentiment should reflect the market.
+
+Not just the participant.
+
+---
+
+# Part 6 — Dynamic Market Narratives
+
+Reduce repetition.
+
+Current issues:
+
+* repeated trends
+* repeated customer voices
+* repeated key facts
+
+Implement:
+
+Larger content pools.
+
+Deterministic selection.
+
+Recent-content memory.
+
+Requirements:
+
+Avoid:
+
+same content appearing repeatedly across adjacent rounds.
+
+Prefer:
+
+content that reflects:
+
+* segment evolution
+* competitor actions
+* category conditions
+
+The market briefing should increasingly feel responsive.
+
+---
+
+# Part 7 — Perceptual Map Enhancements
+
+Prepare the perceptual map for future stages.
+
+Implement support for:
+
+* segment size changes
+* segment ownership data
+* competitor segment activity
+
+Do not redesign the map.
+
+Do not clutter the interface.
+
+Focus on architecture support.
+
+If visual changes are introduced:
+
+keep them subtle.
+
+The map should remain interpretable.
+
+---
+
+# Part 8 — Research Compatibility
+
+All new Stage 6 systems must remain compatible with:
+
+* intervention tracking
+* timing instrumentation
+* exports
+* Stage 7 ethical tensions
+* Stage 8 trust systems
+* Stage 9 strategic memory
+* Stage 10 confidence calibration
+* Stage 12 research dashboard
+
+Do not create isolated mechanics.
+
+All new variables should be exportable.
+
+---
+
+# Part 9 — Testing
+
+Extend tests to verify:
+
+* deterministic segment evolution
+* deterministic ownership calculations
+* threshold responses
+* competitor segment awareness
+* public sentiment evolution
+* narrative variety
+* no hidden variable leaks
+
+Run existing tests.
+
+Ensure no regressions.
+
+---
+
+# Deliverables
+
+After implementation provide:
+
+1. Files changed
+
+2. Segment evolution architecture
+
+3. Segment ownership schema
+
+4. Threshold response architecture
+
+5. Public sentiment architecture
+
+6. Narrative variety system
+
+7. Example outcomes for:
+
+   * Startup
+   * Market Leader
+   * Declining Brand
+
+8. New tests added
+
+9. Technical debt introduced
+
+10. Stage 7 readiness assessment
+
+Do not begin Stage 7.
+
+Stop after the Stage 6 report.

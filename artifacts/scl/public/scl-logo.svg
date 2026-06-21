@@ -1,0 +1,16 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Colored_neural_network.svg/1280px-Colored_neural_network.svg.png">
+  <!-- Icon: Interconnected nodes representing consequences -->
+  <circle cx="15" cy="30" r="6" fill="#2563eb" opacity="0.8"/>
+  <circle cx="35" cy="20" r="5" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="35" cy="40" r="5" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="52" cy="30" r="6" fill="#2563eb" opacity="0.8"/>
+  
+  <line x1="15" y1="30" x2="35" y2="20" stroke="#60a5fa" stroke-width="2" opacity="0.5"/>
+  <line x1="15" y1="30" x2="35" y2="40" stroke="#60a5fa" stroke-width="2" opacity="0.5"/>
+  <line x1="35" y1="20" x2="52" y2="30" stroke="#60a5fa" stroke-width="2" opacity="0.5"/>
+  <line x1="35" y1="40" x2="52" y2="30" stroke="#60a5fa" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Text -->
+  <text x="65" y="28" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700" fill="#1e293b">Strategic</text>
+  <text x="65" y="45" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600" fill="#475569">Consequence Lab</text>
+</svg>

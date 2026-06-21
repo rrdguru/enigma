@@ -1,0 +1,284 @@
+# Stage 6.1 — Market Realism Completion Pass
+
+Stage 6 has been implemented successfully.
+
+Do not revisit migration work.
+
+Do not revisit authentication.
+
+Do not revisit database architecture.
+
+Do not revisit exports.
+
+Do not perform another architecture audit.
+
+The objective of this pass is to complete the market realism layer before Stage 7 begins.
+
+This is not a new stage.
+
+This is a refinement pass focused on realism, learning quality, and role differentiation.
+
+---
+
+# Design Goal
+
+The market should feel alive.
+
+The participant should influence the market.
+
+The participant should not control the market.
+
+Most importantly:
+
+The three roles must feel fundamentally different.
+
+Startup:
+
+* resource scarcity
+* experimentation
+* survival
+* finding opportunities
+
+Market Leader:
+
+* defending territory
+* managing inertia
+* avoiding complacency
+* protecting share
+
+Declining Brand:
+
+* credibility recovery
+* difficult trade-offs
+* rebuilding trust
+* deciding what to sacrifice
+
+Do not allow later mechanics to make all three roles converge into the same experience.
+
+---
+
+# Part 1 — Segment Evolution on the Perceptual Map
+
+Stage 6 implemented segment ownership and growth.
+
+However consumers themselves should evolve.
+
+Implement small deterministic perceptual movement of segments over time.
+
+Requirements:
+
+* gradual
+* bounded
+* deterministic
+* explainable
+
+Examples:
+
+Health Seekers may become more premium over time.
+
+Young Professionals may become more modern.
+
+Budget Families may become more value sensitive during difficult market conditions.
+
+Movement should be subtle.
+
+Do not create large jumps.
+
+The goal is to communicate:
+
+Markets evolve.
+
+---
+
+# Part 2 — Competitor Escalation Logic
+
+Stage 6 implemented segment awareness.
+
+Now implement escalation logic.
+
+Competitors should not merely react.
+
+Competitors should sometimes escalate.
+
+Examples:
+
+If participant dominates a segment for multiple rounds:
+
+* launch a sub-brand
+* defend with promotion
+* expand distribution
+* reposition
+
+The exact action should depend on:
+
+* competitor identity
+* resources
+* segment relevance
+
+Do not hardcode specific outcomes.
+
+Use the existing competitor architecture.
+
+The lesson should be:
+
+Success attracts competition.
+
+---
+
+# Part 3 — Ownership Through Research, Not Dashboards
+
+Do NOT expose raw ownership percentages through the dashboard.
+
+Maintain the principle:
+
+Research
+→ Better Information
+→ Better Decisions
+
+Instead:
+
+Extend relevant research products to reveal ownership signals.
+
+Examples:
+
+"Health Seekers increasingly associate the category with ZapBites."
+
+"Your brand is becoming a serious consideration among Rural Loyalists."
+
+"Participant awareness among Young Professionals appears to be accelerating."
+
+Participants should infer ownership.
+
+Do not reveal engine internals.
+
+---
+
+# Part 4 — Public Sentiment Memory
+
+Current sentiment reacts.
+
+Now add memory.
+
+Example:
+
+Round 2:
+Health discussion emerges.
+
+Round 3:
+Health discussion intensifies.
+
+Round 4:
+Consumers begin questioning authenticity.
+
+Sentiment should evolve through time.
+
+The market should remember.
+
+Do not make sentiment purely round-based.
+
+Use prior conditions and prior events.
+
+---
+
+# Part 5 — Narrative Continuity
+
+Market briefings should acknowledge prior developments.
+
+Examples:
+
+"Interest in health-focused products continues to grow."
+
+"Value-focused brands remain under pressure."
+
+"Premium entrants are attracting increased attention."
+
+Participants should feel that:
+
+Last round mattered.
+
+Avoid making each round feel isolated.
+
+---
+
+# Part 6 — Content Repetition Protection
+
+Further reduce repetition.
+
+Protect against:
+
+* customer voice repetition
+* briefing repetition
+* trend repetition
+* sentiment repetition
+
+Use deterministic memory windows.
+
+Recent content should be temporarily deprioritized.
+
+The simulation should remain deterministic.
+
+---
+
+# Part 7 — Role Verification
+
+Run complete six-round simulations for:
+
+Startup
+Market Leader
+Declining Brand
+
+Verify:
+
+* role-specific challenges remain visible
+* role-specific strengths remain visible
+* no role collapses into another role's experience
+
+Provide evidence.
+
+This is critical.
+
+Role differentiation is one of the primary learning objectives.
+
+---
+
+# Part 8 — Research Readiness
+
+Verify all new variables remain compatible with:
+
+* Stage 7 ethical tensions
+* Stage 8 trust systems
+* Stage 9 strategic memory
+* Stage 10 confidence calibration
+* Stage 12 research exports
+
+Do not introduce isolated mechanics.
+
+---
+
+# Deliverables
+
+Provide:
+
+1. Files changed
+
+2. Segment movement architecture
+
+3. Competitor escalation architecture
+
+4. Research ownership signal design
+
+5. Sentiment memory architecture
+
+6. Narrative continuity design
+
+7. Role verification results
+
+8. New tests added
+
+9. Technical debt introduced
+
+10. Stage 7 readiness assessment
+
+After this pass, stop.
+
+Do not implement Stage 7 yet.

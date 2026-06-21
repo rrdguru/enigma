@@ -1,0 +1,19 @@
+{
+  "name": "@workspace/scl-engine",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node_modules/.pnpm/node_modules/.bin/tsx --test src/simulation.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:"
+  }
+}

@@ -1,0 +1,1 @@
+- [Stage 6.1 engine patterns](stage-6-1-engine-patterns.md) — sentiment EWMA + feedback key tracking + ownership signals; all seeded-deterministic, no Math.random
